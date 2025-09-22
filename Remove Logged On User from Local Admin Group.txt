@@ -1,0 +1,3 @@
+Remove Logged On User from Local Admin Group
+
+Script Link:- https://github.com/ChanderManiPandey2022/Remove-Logged-On-User-from-Local-Admin-Group/releases/download/v1.0/Remove.Logged.On.User.from.Local.Admin.Group.zip
